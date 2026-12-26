@@ -25,3 +25,9 @@ The server serves public files only. Keep secrets outside public/. Never cache p
 
 Original supplied PoliticiBru interface. Guided step semantics reference the [Sankofa component library](https://sankofa-visual-template-library.vercel.app/) revision e0f2e01. Third-party libraries and fonts are rebuilt from the lockfile. See THIRD_PARTY.md.
 
+
+## Read-only database
+
+The preview branch reads GET /api/target using NX_READ_URL, a sensitive branch-specific secret. The role nx_preview has SELECT on a single BS5 view. Provision it separately with a generated credential before applying db/001.sql to an empty database. There is no intake API. Review events are deny-by-default with row security forced. Do not grant the preview role table access. No voter or resident records belong in this environment.
+
+Recovery rehearsal before intake: restore a Neon branch to a prior timestamp within its retained window. Validate the BS5 target and access restrictions with a new restricted credential. Change the preview secret and redeploy only after comparison. Test rollback to the previous branch and revoke stale credentials. Never copy production personal records to preview.

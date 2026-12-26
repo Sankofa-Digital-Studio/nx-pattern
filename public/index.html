@@ -3125,10 +3125,10 @@
             tbody.innerHTML = escrowLedgerData.map(item => `
                 <tr class="hover:bg-themeBg/60 transition-colors">
                     <td class="p-3.5 font-mono text-[11px] text-slate-500">${item.date}</td>
-                    <td class="p-3.5 font-bold text-themeDark">${item.recipient}</td>
-                    <td class="p-3.5 text-slate-600">${item.donor}</td>
+                    <td class="p-3.5 font-bold text-themeDark">${literalText(item.recipient)}</td>
+                    <td class="p-3.5 text-slate-600">${literalText(item.donor)}</td>
                     <td class="p-3.5 text-slate-700">${literalText(item.condition)}</td>
-                    <td class="p-3.5 font-mono font-black text-themePrimary">${item.amount}</td>
+                    <td class="p-3.5 font-mono font-black text-themePrimary">${literalText(item.amount)}</td>
                     <td class="p-3.5">
                         <span class="px-2.5 py-1 rounded bg-themeSurface border border-themeBorder font-mono text-[11px] font-bold text-themeDark">
                             ${item.state}
