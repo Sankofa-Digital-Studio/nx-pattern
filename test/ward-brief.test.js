@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { Script } from 'node:vm';
-const html = await readFile(new URL('../public/index.html', import.meta.url), 'utf8');
+const html = await readFile(new URL('../public/ward.html', import.meta.url), 'utf8');
 test('ward brief renders the sourced notice sample and filters by ward', () => {
   const filters = Object.fromEntries(['area','service','scope'].map(id => [id,{value:'all',addEventListener(type, listener){this.change=listener}}]));
   const cards = [];

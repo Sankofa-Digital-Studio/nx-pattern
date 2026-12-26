@@ -1,5 +1,5 @@
 {
-  "name": "politibru",
+  "name": "nx-pattern",
   "private": true,
   "type": "module",
   "engines": {
@@ -7,6 +7,14 @@
   },
   "scripts": {
     "start": "node scripts/serve.js",
-    "test": "node --test"
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "^6.0.0",
+    "@fontsource/jetbrains-mono": "^6.0.0",
+    "chart.js": "^4.6.4",
+    "lucide": "^1.96.0",
+    "tailwindcss": "^3.4.19"
   }
 }

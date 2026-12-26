@@ -1,0 +1,26 @@
+#nx{overflow-wrap:anywhere;scroll-margin-top:170px;color:var(--color-dark);font-size:15px;line-height:1.6}
+#nx .nxbar,#nx .nxfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+#nx .nxbar{background:var(--color-dark);color:white;border-radius:15px 15px 0 0;padding:10px 20px;font-size:13px}
+#nx .nxbody{padding:clamp(16px,3vw,32px)}
+#nx :is(h2,h3,p,aside,label,article){margin-bottom:12px}
+#nx h2{font-size:clamp(23px,3vw,32px);font-weight:850;line-height:1.2}
+#nx h3{font-size:20px;font-weight:750}
+#nx small,#nx strong,#nx summary,#nx a{color:var(--color-primary);font-weight:700}
+#nx a{text-decoration:underline}
+#nx progress{width:100%;display:block;height:7px;accent-color:var(--color-primary);margin:10px 0 20px}
+#nx aside{padding:15px;background:var(--color-primary-light,var(--color-surface));border-left:4px solid var(--color-primary);white-space:pre-line}
+#nx :is(button,input,textarea,select){border:1px solid var(--color-border);border-radius:9px;padding:10px 12px;background:white;color:var(--color-dark);max-width:100%;font-size:14px}
+#nx button{font-weight:700}
+#nx .nxprimary,#nx #save{background:var(--color-primary);color:white}
+#nx label{display:block;font-weight:600}
+#nx :is(input:not([type=checkbox]),select,textarea){display:block;width:100%}
+#nx input[type=checkbox]{height:18px;width:18px;accent-color:var(--color-primary)}
+#nx .nxfoot{margin-top:18px;border-top:1px solid var(--color-border);padding-top:14px}
+#nx .matrix{display:grid;grid-template-columns:1fr 2fr 2fr;gap:16px;padding-top:14px;border-top:1px solid var(--color-border)}
+#nx .matrix h2{font-size:17px}
+@media(max-width:900px),(max-height:720px){#main-header{position:relative!important}#nx{scroll-margin-top:8px}#nx .matrix{display:block}#nx .nxbar{padding:8px 12px}#nx .nxbar button{padding:6px}}
+@media(min-width:901px){#nx{scroll-margin-top:260px}}
+#view-parties{min-width:0;max-width:100%;overflow-x:auto}
+#nx .nxbar small{color:inherit}
+#nx :focus-visible{outline:3px solid var(--color-accent);outline-offset:2px}
+#nx h2:focus{outline:none}
