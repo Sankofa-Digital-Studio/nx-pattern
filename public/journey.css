@@ -24,3 +24,55 @@
 #nx .nxbar small{color:inherit}
 #nx :focus-visible{outline:3px solid var(--color-accent);outline-offset:2px}
 #nx h2:focus{outline:none}
+#privatePilot{font-size:15px;line-height:1.55;color:var(--color-dark);scroll-margin-top:265px;overflow-wrap:anywhere}
+#privatePilot h2{font-size:25px;font-weight:800}
+#privatePilot button,#privatePilot input,#privatePilot textarea,#privatePilot select{border:1px solid var(--color-border);background:white;border-radius:9px;padding:11px;max-width:100%;font-size:16px}
+#privatePilot button{font-size:14px;font-weight:700;margin:3px}
+#privatePilot button.primary{background:var(--color-primary);color:white}
+#privatePilot label{display:block;font-weight:600;margin:12px 0}
+#privatePilot :is(input,textarea,select){display:block;width:100%;font-weight:400}
+#privatePilot [role=status]{font-weight:700;color:var(--color-primary)}
+@media(max-width:900px),(max-height:720px){#privatePilot{scroll-margin-top:10px}}
+#privatePilot [data-do=close]{white-space:nowrap;flex-shrink:0}#privatePilot [data-do=logout]{white-space:nowrap}#privatePilot summary{cursor:pointer}
+/* Private workspace and shared navigation */
+#main-header .nx-entry{padding:10px 14px;border-radius:9px;font-size:13px;font-weight:700;border:1px solid #ffffff70;text-decoration:none;line-height:20px}
+#main-header .nx-entry:hover{background:#fff2}
+#main-header #nxStart{font-size:13px;line-height:20px;padding:11px 14px}
+#main-header .nx-actions{justify-content:flex-end}
+#main-header .nx-actions>span{margin-right:auto}
+#privatePilot{position:relative;overflow:hidden;border-radius:18px;box-shadow:0 10px 32px #39251a0c}
+#privatePilot .nx-toolbar{background:var(--color-dark);color:white;padding:12px 20px;margin:-2rem -2rem 22px}
+#privatePilot .nx-toolbar b{color:#ffdcaa;letter-spacing:.09em;font:700 11px 'JetBrains Mono',monospace}
+#privatePilot .nx-toolbar button{background:none;color:white;border:1px solid #ffffff60;padding:7px 14px}
+#privatePilot .nx-login{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:5%;padding:14px 3% 22px}
+#privatePilot .nx-login h2{font-size:clamp(26px,3vw,36px);line-height:1.12;letter-spacing:-.035em;margin:10px 0 16px}
+#privatePilot .nx-login form{margin:0}
+#privatePilot .nx-login label:first-child{margin-top:0}
+#privatePilot .nx-login button{margin:0;width:100%}
+#privatePilot .nx-login small{color:var(--color-primary);font-weight:700}
+#privatePilot .nx-status{padding:14px 16px;background:var(--color-primary-light);border-left:4px solid var(--color-primary);border-radius:0 10px 10px 0}
+#privatePilot .nx-status strong{display:block}
+#privatePilot .nx-status p{font-size:14px}
+#privatePilot article{border:1px solid var(--color-border)}
+#privatePilot article small{margin:4px 0 10px;color:#63594f}
+#privatePilot article b{text-transform:capitalize}
+#privatePilot summary{font-weight:700;padding:12px 0}
+#privatePilot :focus-visible{outline:3px solid var(--color-accent);outline-offset:2px}
+#privatePilot [role=status]:empty{display:none}
+#privatePilot progress{height:6px;width:100%;display:block;accent-color:var(--color-primary)}
+#privatePilot .nx-user strong{margin-right:auto}
+#privatePilot button:not(.primary):hover{border-color:var(--color-accent)}
+#privatePilot form button.primary{padding:12px 20px}
+@media(max-width:767px){
+ #privatePilot .nx-login{display:block;padding:0}
+ #privatePilot .nx-login form{margin-top:20px}
+ #privatePilot .nx-toolbar{margin:-20px -20px 18px;padding:10px 16px}
+ #main-header .nx-actions{display:grid;grid-template-columns:auto auto;justify-content:stretch}
+ #main-header .nx-actions>span{grid-column:1/-1}
+ #main-header .nx-entry,#main-header #nxStart{font-size:12px;text-align:center;padding:10px 5px}
+ #main-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+ #main-nav button{white-space:normal;text-align:left;line-height:1.35;padding:8px 7px}
+ #privatePilot .nx-user strong{width:100%}
+ #privatePilot h2{font-size:23px;line-height:1.2}
+}
+@media(min-width:768px){#privatePilot .nx-toolbar{margin:-32px -32px 22px}}
